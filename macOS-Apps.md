@@ -1,4 +1,4 @@
-This is my "tried and true" list of apps that go on every machine after an installation. I often install other apps not listed here.
+This is my "tried and true" list of apps & other tools that go on every machine after an installation. I often install other things not listed here.
 
 #### Third Party Distributed Apps
 
