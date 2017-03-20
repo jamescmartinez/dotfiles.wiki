@@ -22,3 +22,6 @@ This is my "tried and true" list of apps that go on every machine after an insta
 * Magnet
 * Todoist
 * Xcode
+
+#### Misc
+* [Snazzy](https://github.com/sindresorhus/iterm2-snazzy)
