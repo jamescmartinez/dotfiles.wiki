@@ -5,10 +5,13 @@ This is my "tried and true" list of apps & other tools that go on every machine 
 * Alfred
 * AppCleaner
 * Atom
+* Dash
 * Dropbox
+* Fantastical
 * Google Chrome
 * iTerm2
-* Postman
+* Screenhero
+* Sip
 * Sketch
 * Slack
 * Spotify
@@ -18,7 +21,6 @@ This is my "tried and true" list of apps & other tools that go on every machine 
 
 * 1Password
 * Giphy Capture
-* Harvest
 * Magnet
 * Todoist
 * Xcode
