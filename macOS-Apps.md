@@ -10,6 +10,7 @@ This is my "tried and true" list of apps & other tools that go on every machine 
 * Fantastical
 * Google Chrome
 * iTerm2
+* [Messenger](https://fbmacmessenger.rsms.me/)
 * Screenhero
 * Sip
 * Sketch
