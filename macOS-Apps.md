@@ -6,9 +6,13 @@ This is my "tried and true" list of apps & other tools that go on every machine 
 * AppCleaner
 * Dash
 * Dropbox
+* Gifox
 * Google Chrome
-* iTerm2
+* iTerm2 or [kitty](https://github.com/kovidgoyal/kitty)
 * [Messenger](https://fbmacmessenger.rsms.me/)
+* [Overkill](https://github.com/KrauseFx/overkill-for-mac)
+* [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
+* [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
 * Sip
 * Sketch
 * Slack
@@ -18,7 +22,6 @@ This is my "tried and true" list of apps & other tools that go on every machine 
 #### App Store Distributed Apps
 
 * 1Password
-* Giphy Capture
 * Magnet
 * Todoist
 * Xcode
