@@ -1,5 +1,7 @@
 This is my "tried and true" list of apps & other tools that go on every machine after an installation. I often install other things not listed here.
 
+First, I start by following some of the steps (not all) in the [hardening macOS](https://blog.bejarano.io/hardening-macos.html) guide. Then I install my apps.
+
 #### Third Party Distributed Apps
 
 * Alfred
