@@ -8,7 +8,6 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 * AppCleaner
 * Dash
 * Dropbox
-* Gifox
 * Google Chrome
 * iTerm2 or [kitty](https://github.com/kovidgoyal/kitty)
 * [Messenger (Caprine)](https://sindresorhus.com/caprine/)
@@ -23,6 +22,7 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 #### App Store Distributed Apps
 
 * 1Password
+* Gifox
 * Magnet
 * Slack
 * Todoist
