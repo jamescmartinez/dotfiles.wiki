@@ -17,7 +17,6 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 * [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
 * Sip
 * Sketch
-* Slack
 * Spotify
 * WhatsApp
 
@@ -25,8 +24,6 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 
 * 1Password
 * Magnet
+* Slack
 * Todoist
 * Xcode
-
-#### Misc
-* [Snazzy](https://github.com/sindresorhus/iterm2-snazzy)
