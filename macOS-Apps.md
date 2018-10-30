@@ -11,7 +11,7 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 * Gifox
 * Google Chrome
 * iTerm2 or [kitty](https://github.com/kovidgoyal/kitty)
-* [Messenger](https://fbmacmessenger.rsms.me/)
+* [Messenger (Caprine)](https://sindresorhus.com/caprine/)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac)
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
 * [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
