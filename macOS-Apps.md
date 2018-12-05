@@ -9,7 +9,7 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 * Dash
 * Dropbox
 * Google Chrome
-* iTerm2 or [kitty](https://github.com/kovidgoyal/kitty)
+* iTerm2 or [kitty](https://github.com/kovidgoyal/kitty) - _note: if using kitty, use `brew cask install kitty`_
 * [Messenger (Caprine)](https://sindresorhus.com/caprine/)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac)
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
