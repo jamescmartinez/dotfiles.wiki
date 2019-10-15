@@ -1,29 +1,33 @@
-This is my "tried and true" list of apps & other tools that go on every machine after an installation. I often install other things not listed here.
+This is my "tried and true" list of apps & other tools that go on every machine after a fresh OS installation. I often install other things not listed here.
 
-First, I start by following some of the steps (not all) in the [hardening macOS](https://blog.bejarano.io/hardening-macos.html) guide. Then I install my apps.
+First, I start by following some of the steps (not all) in the [hardening macOS](https://blog.bejarano.io/hardening-macos.html) guide. Then I install my apps:
 
 #### Third Party Distributed Apps
 
 * Alfred
 * AppCleaner
+* [Caprine (Facebook Messenger)](https://sindresorhus.com/caprine/)
 * Dash
+* Deckset
 * Dropbox
 * Google Chrome
-* iTerm2 or [kitty](https://github.com/kovidgoyal/kitty) - _note: if using kitty, use `brew cask install kitty`_
-* [Messenger (Caprine)](https://sindresorhus.com/caprine/)
-* [Overkill](https://github.com/KrauseFx/overkill-for-mac)
+* [kitty](https://github.com/kovidgoyal/kitty)
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
 * [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
 * Sip
 * Sketch
 * Spotify
+* Visual Studio Code
 * WhatsApp
+* Zoom
 
 #### App Store Distributed Apps
 
 * 1Password
+* Amphetamine
 * Gifox
 * Magnet
+* Micro Snitch
 * Slack
 * Todoist
 * Xcode
