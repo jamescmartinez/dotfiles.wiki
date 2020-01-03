@@ -14,6 +14,7 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 * [kitty](https://github.com/kovidgoyal/kitty)
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
 * [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
+* [SteelSeries ExactMouse Tool](https://downloads.steelseriescdn.com/drivers/tools/steelseries-exactmouse-tool.dmg)
 * Sip
 * Sketch
 * Spotify
