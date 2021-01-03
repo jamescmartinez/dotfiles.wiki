@@ -6,20 +6,18 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 
 * Alfred
 * AppCleaner
-* [Caprine (Facebook Messenger)](https://sindresorhus.com/caprine/)
-* Dash
+* Charles Proxy
 * Deckset
 * Dropbox
+* Figma
 * Google Chrome
 * [kitty](https://github.com/kovidgoyal/kitty)
+* Notion
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
 * [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
 * [SteelSeries ExactMouse Tool](https://downloads.steelseriescdn.com/drivers/tools/steelseries-exactmouse-tool.dmg)
-* Sip
-* Sketch
 * Spotify
 * Visual Studio Code
-* WhatsApp
 * Zoom
 
 #### App Store Distributed Apps
@@ -28,7 +26,6 @@ First, I start by following some of the steps (not all) in the [hardening macOS]
 * Amphetamine
 * Gifox
 * Magnet
-* Micro Snitch
 * Slack
 * Todoist
 * Xcode
