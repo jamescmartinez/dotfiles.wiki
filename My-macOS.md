@@ -1,8 +1,17 @@
-This is my "tried and true" list of apps & other tools that go on every machine after a fresh OS installation. I often install other things not listed here.
+# My macOS
 
-First, I start by following some of the steps (not all) in the [hardening macOS](https://blog.bejarano.io/hardening-macos.html) guide. Then I install my apps:
+1. Set the DNS servers to [Cloudflare DNS](https://1.1.1.1/dns/) (`1.1.1.1` & `1.0.0.1`).
+1. Install [my dotfiles](https://github.com/jamescmartinez/dotfiles)
+1. Install [Homebrew](https://brew.sh) and run `brew bundle --file ~/Brewfile` to install programs from my dotfiles-installed `Brewfile`.
+1. Set fish as the default shell with:
+    ```sh
+    echo /usr/local/bin/fish | sudo tee -a /etc/shells
+    chsh -s /usr/local/bin/fish
+    ```
+1. Install [Fisher](https://github.com/jorgebucaran/fisher) and run `fisher update` to install plugins from my dotfiles-installed `~/.config/fish/fish_plugins`.
+1. Continue installing other apps.
 
-#### Third Party Distributed Apps
+#### Third-Party Distributed Apps
 
 * Alfred
 * AppCleaner
