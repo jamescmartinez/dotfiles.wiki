@@ -8,7 +8,7 @@
     echo /usr/local/bin/fish | sudo tee -a /etc/shells
     chsh -s /usr/local/bin/fish
     ```
-1. Install [Fisher](https://github.com/jorgebucaran/fisher) and run `fisher update` to install plugins from my dotfiles-installed `~/.config/fish/fish_plugins`.
+1. Install [Fisher](https://github.com/jorgebucaran/fisher) and run `fisher update` to install plugins from my dotfiles-installed `~/.config/fish/fish_plugins`. If `fisher update` does not install the plugins, it's probably because fisher replaced the symlink with a new `fish_plugins` file upon installation. Quick fix: run a `git reset` on `~/dotfiles` and run `fisher update` again.
 1. Continue installing other apps.
 
 #### Third-Party Distributed Apps
