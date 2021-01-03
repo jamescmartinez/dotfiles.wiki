@@ -2,7 +2,7 @@
 
 1. Set the DNS servers to [Cloudflare DNS](https://1.1.1.1/dns/) (`1.1.1.1` & `1.0.0.1`).
 1. Install [my dotfiles](https://github.com/jamescmartinez/dotfiles)
-1. Install [Homebrew](https://brew.sh) and run `cd ~ & brew bundle` to install programs from my dotfiles-installed `Brewfile`.
+1. Install [Homebrew](https://brew.sh) and run `brew bundle --file ~/Brewfile` to install programs from my dotfiles-installed `Brewfile`.
 1. Set fish as the default shell with:
     ```sh
     echo /usr/local/bin/fish | sudo tee -a /etc/shells
