@@ -17,6 +17,7 @@
 * AppCleaner
 * Charles Proxy
 * Deckset
+* Docker
 * Dropbox
 * Figma
 * Google Chrome
@@ -24,8 +25,9 @@
 * Notion
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
 * [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
-* [SteelSeries ExactMouse Tool](https://downloads.steelseriescdn.com/drivers/tools/steelseries-exactmouse-tool.dmg)
+* Sourcetree
 * Spotify
+* [SteelSeries ExactMouse Tool](https://downloads.steelseriescdn.com/drivers/tools/steelseries-exactmouse-tool.dmg)
 * Visual Studio Code
 * Zoom
 
