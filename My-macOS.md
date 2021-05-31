@@ -1,6 +1,8 @@
 # My macOS
 
 1. Set the DNS servers to [Cloudflare DNS](https://1.1.1.1/dns/) (`1.1.1.1` & `1.0.0.1`).
+1. Install Command Line Tools with `xcode-select --install`
+1. [Configure GitHub SSH](https://gist.github.com/jamescmartinez/a1f32830e57cf2a3fa62)
 1. Install [my dotfiles](https://github.com/jamescmartinez/dotfiles)
 1. Install [Homebrew](https://brew.sh) and run `brew bundle --file ~/Brewfile` to install programs from my dotfiles-installed `Brewfile`.
 1. Set fish as the default shell with:
@@ -28,7 +30,6 @@
 * [kitty](https://github.com/kovidgoyal/kitty)
 * Notion
 * [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
-* [Sensible Side Buttons](http://sensible-side-buttons.archagon.net/)
 * Sourcetree
 * Spotify
 * [SteelSeries ExactMouse Tool](https://downloads.steelseriescdn.com/drivers/tools/steelseries-exactmouse-tool.dmg)
