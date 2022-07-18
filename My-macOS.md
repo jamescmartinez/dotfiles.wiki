@@ -31,7 +31,6 @@
 * [kitty](https://github.com/kovidgoyal/kitty)
 * [LinearMouse](https://linearmouse.org)
 * Notion
-* Sourcetree
 * Spotify
 * Visual Studio Code
 * Zoom
