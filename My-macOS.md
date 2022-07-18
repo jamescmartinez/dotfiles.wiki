@@ -27,6 +27,7 @@
 * Dropbox
 * Figma
 * Google Chrome
+* [KeyboardCleanTool](https://folivora.ai/keyboardcleantool)
 * [kitty](https://github.com/kovidgoyal/kitty)
 * [LinearMouse](https://linearmouse.org)
 * Notion
