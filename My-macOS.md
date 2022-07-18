@@ -28,11 +28,10 @@
 * Figma
 * Google Chrome
 * [kitty](https://github.com/kovidgoyal/kitty)
+* [LinearMouse](https://linearmouse.org)
 * Notion
-* [Scroll Reverser](https://pilotmoon.com/scrollreverser/)
 * Sourcetree
 * Spotify
-* [SteelSeries ExactMouse Tool](https://downloads.steelseriescdn.com/drivers/tools/steelseries-exactmouse-tool.dmg)
 * Visual Studio Code
 * Zoom
 
