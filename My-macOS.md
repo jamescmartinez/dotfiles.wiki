@@ -31,6 +31,7 @@
 * [kitty](https://github.com/kovidgoyal/kitty)
 * [LinearMouse](https://linearmouse.org)
 * Notion
+* Onyx
 * Spotify
 * Visual Studio Code
 * Zoom
@@ -40,6 +41,8 @@
 * 1Password
 * Amphetamine
 * Gifox
+* Hand Mirror
+* Hidden Bar
 * Magnet
 * Slack
 * Todoist
