@@ -44,6 +44,7 @@
 * Hand Mirror
 * Hidden Bar
 * Magnet
+* [MeetingBar](https://github.com/leits/MeetingBar)
 * Slack
 * Todoist
 * Xcode
