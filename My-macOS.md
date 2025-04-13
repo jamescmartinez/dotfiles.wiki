@@ -1,6 +1,6 @@
 # My macOS
 
-1. Set the DNS servers to [Cloudflare DNS](https://1.1.1.1/dns/) (`1.1.1.1` & `1.0.0.1`).
+1. Set the DNS servers to [Cloudflare DNS](https://1.1.1.1/dns/) (`1.1.1.1` & `1.0.0.1` & `2606:4700:4700::1111` & `2606:4700:4700::1001`).
 1. Install Command Line Tools with `xcode-select --install`
 1. [Configure GitHub SSH](https://gist.github.com/jamescmartinez/a1f32830e57cf2a3fa62)
 1. Install [my dotfiles](https://github.com/jamescmartinez/dotfiles)
