@@ -1,1 +1,1 @@
-[Moved](https://github.com/jamescmartinez/dotfiles/blob/master/README.md)
+[Moved to README](https://github.com/jamescmartinez/dotfiles/blob/master/README.md)
